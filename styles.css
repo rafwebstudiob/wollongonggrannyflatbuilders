@@ -270,3 +270,7 @@ ol.steps{list-style:none;padding:0;margin:0 0 16px}
 .type-grid .photo-card{min-height:100%}
 
 .narrow-copy{max-width:860px}
+/* form trust lines (2 Jan 2027) */
+.form-trust{font-weight:700;color:var(--green);font-size:.95rem;margin:-.2em 0 .5em}
+.form-budget{font-size:.92rem;color:var(--muted);margin:0 0 .8em}
+.form-budget a{font-weight:700}
